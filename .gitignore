@@ -9,3 +9,4 @@ coverage/
 !.env.example
 .gmp_cache/
 .aistudio/
+.vercel/
