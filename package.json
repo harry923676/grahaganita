@@ -3,6 +3,13 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "imports": {
+    "#astronomy-engine": {
+      "types": "astronomy-engine",
+      "node": "./src/engine/astronomy-engine-node.cjs",
+      "default": "astronomy-engine"
+    }
+  },
   "scripts": {
     "dev": "tsx server.ts",
     "start": "tsx server.ts",

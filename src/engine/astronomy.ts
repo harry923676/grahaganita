@@ -1,4 +1,4 @@
-import * as Astronomy from 'astronomy-engine';
+import * as Astronomy from '#astronomy-engine';
 import { AYANAMSA_OPTIONS, COMBUSTION_ORBS, NAKSHATRAS, RASHIS, VIMSHOTTARI_ORDER, VIMSHOTTARI_YEARS } from './constants.ts';
 import type {
   AstronomicalContext,

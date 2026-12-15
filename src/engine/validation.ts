@@ -1,5 +1,5 @@
 import { computeAstronomicalContext, computeAyanamsa, computeBodyApparentEcliptic, formatDMS, norm180, norm360 } from './astronomy.ts';
-import * as Astronomy from 'astronomy-engine';
+import * as Astronomy from '#astronomy-engine';
 import { CITIES } from './cities.ts';
 import { KP_249_TABLE, NAKSHATRAS, RASHIS } from './constants.ts';
 import { computeKundali, DEFAULT_BIRTH_INPUT, DEFAULT_SETTINGS } from './kundali.ts';
