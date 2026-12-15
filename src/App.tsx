@@ -5,7 +5,7 @@ import { BookmarkCheck, BookmarkPlus, Menu, Moon, Sun, X } from 'lucide-react';
 import { AYANAMSA_OPTIONS } from './engine/constants.ts';
 import { computeKundali, DEFAULT_BIRTH_INPUT, DEFAULT_SETTINGS } from './engine/kundali.ts';
 import type { AyanamsaId, BirthInput, CalculationSettings, ChartStyle, LanguageCode, MangalDoshaSchool } from './engine/types.ts';
-import { auth, logOut, signInWithGoogle } from './lib/firebase.ts';
+import { auth, logOut, signInWithGoogle, signInWithGoogleRedirect } from './lib/firebase.ts';
 import {
   deleteKundaliProfile,
   deleteMatchReport,
@@ -234,7 +234,15 @@ export default function App() {
         return false;
       }
       if (code === 'auth/popup-blocked') {
-        setBannerError('Sign-in popup was blocked by your browser. Please allow popups for this site and try again.');
+        try {
+          await signInWithGoogleRedirect();
+        } catch (redirectError) {
+          setBannerError(
+            redirectError instanceof Error
+              ? redirectError.message
+              : 'Google sign-in could not continue after the popup was blocked.',
+          );
+        }
       } else {
         setBannerError(err instanceof Error ? err.message : 'Google sign-in failed. Please try again.');
       }
