@@ -26,7 +26,6 @@ Live app: https://grahaganita.vercel.app
 The Vercel configuration serves the Vite single-page app and routes `/api/*` requests through the Express API. Configure these environment variables in the Vercel project for the associated features:
 
 - `SQL_HOST`, `SQL_USER`, `SQL_PASSWORD`, and `SQL_DB_NAME` for PostgreSQL-backed accounts and saved data
-- `FIREBASE_SERVICE_ACCOUNT_JSON` for Firebase Admin token verification
 - `GEMINI_API_KEY` for AI explanations
 - `VITE_GOOGLE_MAPS_API_KEY` for map search and location services
 
