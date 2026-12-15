@@ -4,13 +4,11 @@
 
 # GrahaGanita
 
-## Live App
-
-[Open GrahaGanita](https://grahaganita.vercel.app)
-
-This contains everything you need to run your app locally.
+Vedic astrology, KP, and astronomical calculation platform.
 
 View your app in AI Studio: https://ai.studio/apps/3a6ab2f0-a37c-4c8c-beb9-a527588d1160
+
+Live app: https://grahaganita.vercel.app
 
 ## Run Locally
 
@@ -25,7 +23,7 @@ View your app in AI Studio: https://ai.studio/apps/3a6ab2f0-a37c-4c8c-beb9-a5275
 
 ## Deploy to Vercel
 
-The Vercel configuration serves the Vite single-page app and routes `/api/*` requests through the Express API. Configure these environment variables in the Vercel project before using the associated features:
+The Vercel configuration serves the Vite single-page app and routes `/api/*` requests through the Express API. Configure these environment variables in the Vercel project for the associated features:
 
 - `SQL_HOST`, `SQL_USER`, `SQL_PASSWORD`, and `SQL_DB_NAME` for PostgreSQL-backed accounts and saved data
 - `FIREBASE_SERVICE_ACCOUNT_JSON` for Firebase Admin token verification
